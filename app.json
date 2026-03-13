@@ -9,7 +9,13 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.karavan",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Karavan needs your location to show you on the map.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Karavan uses your location in the background to keep your group updated.",
+        "NSLocationAlwaysUsageDescription": "Karavan uses your location in the background to keep your group updated."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +25,13 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.yourname.karavan",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
     },
     "web": {
       "output": "static",
@@ -37,6 +49,14 @@
           "dark": {
             "backgroundColor": "#000000"
           }
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Karavan needs your location to show you on the map.",
+          "locationAlwaysPermission": "Karavan uses your location in the background to keep your group updated.",
+          "locationWhenInUsePermission": "Karavan needs your location to show you on the map."
         }
       ]
     ],
